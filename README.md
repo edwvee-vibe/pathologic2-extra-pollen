@@ -1,7 +1,7 @@
 # Extra Pollen for Pathologic 2
 
-A small [BepInEx](https://github.com/BepInEx/BepInEx) plugin for the glowing pollen above the steppe herbs (twyre, savyur,
-whitewhip, ashen swish).
+A small [BepInEx](https://github.com/BepInEx/BepInEx) plugin that makes steppe herbs (twyre, savyur, whitewhip, ashen swish)
+easier to gather: they appear further away, and give off much more pollen.
 
 In the game a steppe herb appears only 30 m away from the player: until then it physically isn't there. From 25 m it starts
 to give off pollen. The pollen is a small particle effect inside the herb model: every 3 seconds the game picks a random
