@@ -1,21 +1,25 @@
 # Extra Pollen for Pathologic 2
 
-A small [BepInEx](https://github.com/BepInEx/BepInEx) plugin that makes the steppe herbs (twyre, savyur, whitewhip, ashen
-swish) give off ten times more of their glowing motes. They are easiest to see at night.
+A small [BepInEx](https://github.com/BepInEx/BepInEx) plugin for the glowing pollen above the steppe herbs (twyre, savyur,
+whitewhip, ashen swish).
 
-## How it works
+In the game a steppe herb appears only 30 m away from the player: until then it physically isn't there. From 25 m it starts
+to give off pollen. The pollen is a small particle effect inside the herb model: every 3 seconds the game picks a random
+wind, bends the herb and emits 0–5 motes per second depending on how strong the wind is (in a calm, none at all). The motes
+are not lit by the sun or the moon and keep the same brightness all the time, which is why they stand out at night, when
+everything around them is dark, and are hard to see in the daytime.
 
-Each herb model has a small particle effect called `Pollen`. Within 25 m of the player the game picks a random wind every
-3 seconds, bends the herb and emits 0–5 motes per second depending on how strong the wind is (in a calm, none at all).
-The mod multiplies that rate, so the motes still come and go with the wind, only more of them.
+The mod greatly increases both the distance at which herbs appear and the distance at which they give off pollen (150 m each
+by default), and multiplies the number of motes (10 times by default). All of these can be raised much further in the config
+(see the settings below). High values can affect performance.
 
-It also lets herbs give off motes up to 150 m away (`PollenDistance`). Beyond 150 m the motes are drawn on a layer the camera
-doesn't cull. Steppe herbs normally exist only within 30 m of the player, so they are spawned at least as far as
-`PollenDistance`, or further with `HerbDistance` (then they also no longer pop in right next to you).
+This makes herbs much easier to spot, and with a high multiplier even in the daytime.
+
+The motes still come and go with the wind, only more of them. Beyond 150 m they are drawn on a layer the camera doesn't cull.
 Herbs in town come with the street crowds and keep their usual range.
 
-The same effect also hangs above the save-point grandfather clocks and in a couple of quest spots. Those are left alone
-unless `AlsoOtherPollen` is on.
+The same pollen also hangs above the save-point grandfather clocks, over the earth-healing prototype and at a quest ambush
+spot. The mod leaves it alone there unless `AlsoOtherPollen` is on.
 
 The mod doesn't modify game files or saves. To uninstall, delete the `BepInEx\plugins\pathologic2-extra-pollen` folder.
 
